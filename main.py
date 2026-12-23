@@ -6,7 +6,11 @@ with open('/Users/maxbruch/sendbox/wrrap-yt/YouTube and YouTube Music/history/wa
     data = json.load(f)
     print(type(data))
 
-    withSubtitles = 0
+    
+    
+    
+    
+     withSubtitles = 0
     noSubtitles = 0
     Channels = []
     for item in data:
