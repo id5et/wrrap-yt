@@ -4,9 +4,11 @@ with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') 
     data = json.load(history) # TODO: Get the data from the website instead of the local file
     videos_watched = 0
     advertisement = 0
+    all_type = 0
     for item in data:
 
         if 'title' in item: # TODO: Write a filter for ads and other non-video items
+            all_type += 1
             if item.get('details') and any(detail.get('name') == 'From Google Ads' for detail in item['details']):
                 advertisement += 1
             else:
@@ -14,3 +16,4 @@ with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') 
 
     print(f"Total videos watched: {videos_watched}")
     print(f"Total ads watched: {advertisement}")
+    print(f"Total items: {all_type}")
