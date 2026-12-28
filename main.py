@@ -5,7 +5,7 @@ with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') 
 
     for item in data:
         if 'title' in item:
-            print(f"Title: {item['title']}")
+            print(item['title'])
             
         else:
             print("No title found for this item.")
