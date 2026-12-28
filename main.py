@@ -4,9 +4,16 @@ with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') 
     data = json.load(history) # TODO: Get the data from the website instead of the local file
 
     for item in data:
-        if 'title' in item:
-            print(item['title'])
-            
+        if item.get("Subtitles") is not None:
+            withSubtitles += 1
         else:
-            print("No title found for this item.")
+            withoutSubtitles += 1
+
+    if 'title' in item:
+        print(item['title'])
+    else:
+        print("No title found for this item.")
+
+    print(f"Total videos watched: {withSubtitles}")
+    print(f"Total ad watched: {withoutSubtitles}")
     
