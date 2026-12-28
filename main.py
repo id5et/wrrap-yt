@@ -5,7 +5,7 @@ with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') 
 
     for item in data:
         print(item)
-        if item.get("Subtitles") is not None:
+        if item.get("subtitles") is not None:
             withSubtitles += 1
         else:
             withoutSubtitles += 1
