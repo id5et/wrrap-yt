@@ -1,5 +1,8 @@
 import json
 
+withSubtitles = 0
+withoutSubtitles = 0
+
 with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') as history:
     data = json.load(history) # TODO: Get the data from the website instead of the local file
 
