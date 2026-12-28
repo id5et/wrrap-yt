@@ -8,7 +8,7 @@ with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') 
         videos_watched += 1
 
     if 'title' in item: # TODO: Write a filter for ads and other non-video items
-        print(item['title'])
+        print(item['title'] + "\n")
     else:
         print("No title found for this item.")
 
