@@ -2,7 +2,7 @@ import json
 
 with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') as history:
     data = json.load(history) # TODO: Get the data from the website instead of the local file
-
+    videos_watched = 0
     for item in data:
         print(item)
         videos_watched += 1
