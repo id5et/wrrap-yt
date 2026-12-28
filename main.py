@@ -1,6 +1,6 @@
 import json
 
-with open('data.json', 'r') as history:
+with open('/YouTube and YouTube Music/history/watch-history.json', 'r') as history:
     data = json.load(history)
 
     for item in data:
