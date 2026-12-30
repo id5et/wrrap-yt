@@ -22,5 +22,5 @@ with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') 
 
     print(f"Total videos watched: {videos_watched}")
     print(f"Total ads watched: {advertisement}")
-    print(f"Total items: {all_type}")
+    #print(f"Total items: {all_type}")
     print(f"Most active day: {most_active_day}")
