@@ -7,7 +7,7 @@ with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') 
     all_type = 0
     for item in data:
 
-        if 'title' in item: # TODO: Write a filter for ads and other non-video items
+        if 'title' in item: 
             all_type += 1
             if item.get('details') and any(detail.get('name') == 'From Google Ads' for detail in item['details']):
                 advertisement += 1
