@@ -7,7 +7,9 @@ with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') 
     videos_watched = 0
     advertisement = 0
     all_type = 0
-    most_active_day = None
+    #most_active_day = None
+    most_active_day = Counter([time.strftime('%Y-%m-%d', time.strptime(item['time'], '%Y-%m-%dT%H:%M:%S.%fZ')) for item in data]).most_common(1)[0][0]
+    
     for item in data:
         if 'title' in item: 
             if item.get('details') and any(detail.get('name') == 'From Google Ads' for detail in item['details']):
@@ -15,7 +17,7 @@ with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') 
             else:
                 videos_watched += 1
          # the most active day of the year
-        most_active_day = Counter([time.strftime('%Y-%m-%d', time.strptime(item['time'], '%Y-%m-%dT%H:%M:%S.%fZ')) for item in data]).most_common(1)[0][0]
+#        most_active_day = Counter([time.strftime('%Y-%m-%d', time.strptime(item['time'], '%Y-%m-%dT%H:%M:%S.%fZ')) for item in data]).most_common(1)[0][0]
 
     print(f"Total videos watched: {videos_watched}")
     print(f"Total ads watched: {advertisement}")
