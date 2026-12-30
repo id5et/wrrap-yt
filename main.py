@@ -8,7 +8,7 @@ with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') 
     advertisement = 0
     all_type = 0
     #most_active_day = None
-    most_active_day = Counter([time.strftime('%Y-%m-%d', time.strptime(item['time'], '%Y-%m-%dT%H:%M:%S.%fZ')) for item in data]).most_common(1)[0][0]
+    most_active_day = Counter([time.strftime('%Y-%m-%d', time.strptime(item['time'], '%Y-%m-%dT%H:%M.%fZ')) for item in data]).most_common(1)[0][0]
     
     for item in data:
         if 'title' in item: 
