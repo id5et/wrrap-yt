@@ -15,8 +15,8 @@ with open('wrrap-yt/YouTube and YouTube Music/history/watch-history.json', 'r') 
             else:
                 videos_watched += 1
 
-      # the most acctive day of the year
-      most_active_day = max(set(item.get('date', '') for item in data if 'title' in item))
+    # the most active day of the year
+    most_active_day = max(set(item.get('date', '') for item in data if 'title' in item))
     print(f"Total videos watched: {videos_watched}")
     print(f"Total ads watched: {advertisement}")
     print(f"Total items: {all_type}")
